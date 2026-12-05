@@ -1,0 +1,195 @@
+{
+  "baseUrl": "http://127.0.0.1:3002",
+  "ranAt": "2026-12-05T12:07:57.522Z",
+  "runs": [
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "axe": {
+        "violations": [],
+        "seriousOrCritical": 0
+      },
+      "keyboard": [
+        {
+          "check": "focus-visible",
+          "ok": true,
+          "firstFocus": {
+            "tag": "A",
+            "text": "Skip to content",
+            "outlineWidth": "3px",
+            "outlineStyle": "solid"
+          }
+        },
+        {
+          "check": "tabs-arrow",
+          "ok": true,
+          "selectedAfterArrow": "History"
+        },
+        {
+          "check": "dialog-initial-focus",
+          "ok": true
+        },
+        {
+          "check": "dialog-focus-trap",
+          "ok": true
+        },
+        {
+          "check": "dialog-escape",
+          "ok": true
+        },
+        {
+          "check": "chip-aria-pressed",
+          "ok": true,
+          "before": "true",
+          "after": "false"
+        }
+      ],
+      "screenshot": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/conformance/gallery-en-360x800.png"
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "axe": {
+        "violations": [],
+        "seriousOrCritical": 0
+      },
+      "keyboard": [
+        {
+          "check": "focus-visible",
+          "ok": true,
+          "firstFocus": {
+            "tag": "A",
+            "text": "Skip to content",
+            "outlineWidth": "3px",
+            "outlineStyle": "solid"
+          }
+        },
+        {
+          "check": "tabs-arrow",
+          "ok": true,
+          "selectedAfterArrow": "History"
+        },
+        {
+          "check": "dialog-initial-focus",
+          "ok": true
+        },
+        {
+          "check": "dialog-focus-trap",
+          "ok": true
+        },
+        {
+          "check": "dialog-escape",
+          "ok": true
+        },
+        {
+          "check": "chip-aria-pressed",
+          "ok": true,
+          "before": "true",
+          "after": "false"
+        }
+      ],
+      "screenshot": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/conformance/gallery-en-1280x800.png"
+    },
+    {
+      "locale": "bn",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "axe": {
+        "violations": [],
+        "seriousOrCritical": 0
+      },
+      "keyboard": [
+        {
+          "check": "focus-visible",
+          "ok": true,
+          "firstFocus": {
+            "tag": "A",
+            "text": "Home",
+            "outlineWidth": "3px",
+            "outlineStyle": "solid"
+          }
+        },
+        {
+          "check": "tabs-arrow",
+          "ok": true,
+          "selectedAfterArrow": "ইতিহাস"
+        },
+        {
+          "check": "dialog-initial-focus",
+          "ok": true
+        },
+        {
+          "check": "dialog-focus-trap",
+          "ok": true
+        },
+        {
+          "check": "dialog-escape",
+          "ok": true
+        },
+        {
+          "check": "chip-aria-pressed",
+          "ok": true,
+          "before": "true",
+          "after": "false"
+        }
+      ],
+      "screenshot": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/conformance/gallery-bn-360x800.png"
+    },
+    {
+      "locale": "bn",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "axe": {
+        "violations": [],
+        "seriousOrCritical": 0
+      },
+      "keyboard": [
+        {
+          "check": "focus-visible",
+          "ok": true,
+          "firstFocus": {
+            "tag": "A",
+            "text": "Home",
+            "outlineWidth": "3px",
+            "outlineStyle": "solid"
+          }
+        },
+        {
+          "check": "tabs-arrow",
+          "ok": true,
+          "selectedAfterArrow": "ইতিহাস"
+        },
+        {
+          "check": "dialog-initial-focus",
+          "ok": true
+        },
+        {
+          "check": "dialog-focus-trap",
+          "ok": true
+        },
+        {
+          "check": "dialog-escape",
+          "ok": true
+        },
+        {
+          "check": "chip-aria-pressed",
+          "ok": true,
+          "before": "true",
+          "after": "false"
+        }
+      ],
+      "screenshot": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/conformance/gallery-bn-1280x800.png"
+    }
+  ],
+  "failures": []
+}

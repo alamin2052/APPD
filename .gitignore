@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# tooling
+coverage/
+.vitest/
+playwright-report/
+test-results/
+
+# ui capture artifacts that are regenerated
+docs/ui/baseline/tmp/
+
+# os
+.DS_Store
+Thumbs.db

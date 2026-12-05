@@ -1,0 +1,43 @@
+# TASKS.md
+
+Status: `TODO` · `IN PROGRESS` · `DONE` · `BLOCKED`
+One phase at a time. A task is DONE only with evidence (command output, test name, or committed
+artifact). UI milestones UI-0…UI-2 precede the next functional phase.
+
+## UI milestones (directive section 8)
+
+| ID | Scope | Status | Evidence / note |
+|---|---|---|---|
+| UI-0 | Preflight, sample placed, conformance matrix, ADR UI-001, adoption plan | DONE (baselines exception) | `docs/ui/approved/novacart.html`, `docs/ui/UI_CONFORMANCE.md`, `docs/ui/UI_ADOPTION_PLAN.md`, `DECISIONS.md`. Baseline screenshots NOT captured — no Playwright browser in this environment (`BLOCKERS.md`). |
+| UI-1 | Tokens, self-hosted fonts, Bangla fallback, contrast fixes, tone map, budgets | DONE | `packages/design-tokens/*`, `npm run verify:contrast` all pairs pass, `packages/contracts/src/status.test.ts`, ADR UI-005 budgets. Bangla specimen is in `/dev/ui`; native review pending. |
+| UI-2 | `packages/ui` components and dev gallery | IN PROGRESS | Gallery renders (SSR 200) at `/dev/ui`; 24 unit tests pass; axe/Playwright evidence pending (no browser). 25 primitives implemented: button, card, tag, badge, status/stock tag, inputs (text, textarea, select, checkbox, radio card, phone, OTP), filter chips, tabs, table, pagination, steps, meter, alert, toast queue, skeleton, empty/error/permission states, dialog/drawer/confirm, product art, price, stat, breadcrumb, accordion. Gallery at `/dev/ui`. Still missing: charts, carousel, gallery/zoom, mega menu, dock, sidebar, promo band, announcement bar, rating, count-up, unsaved-changes guard, production axe/Playwright evidence. |
+| UI-3 | Storefront shell (header, mega menu, drawer, bottom nav, announcement bar, footer, cookie center, search overlay, 404/error/offline) | TODO | Needs categories/navigation/search APIs or labelled fixtures. |
+| UI-4 | Admin shell (login/2FA, sidebar, top bar, dock, table/form patterns, dashboard, notifications) | TODO | Needs Phase 2 auth and nav manifest. |
+| UI-5 | Storefront pages per directive 4.1 | TODO | With Phases 3, 5, 7, 8, 9. |
+| UI-6 | Admin pages per directive 4.2 | TODO | With Phase 2 and later phases. |
+| UI-7 | Effects layer behind the rules | TODO | After UI-3 + home page; budgets with effects on. |
+| UI-8 | Hardening: visual regression, accessibility sweep, Bangla review, final conformance report | TODO | Phase 10. |
+
+## Functional phases
+
+| Phase | Scope | Status |
+|---|---|---|
+| 1 | Repository + monorepo, Docker PostgreSQL/Redis, env templates, lint/typecheck/CI, test harness, ADRs, threat model, ERD, state machines | IN PROGRESS (repo + UI foundation done; API/DB/CI TODO) |
+| 2 | Staff auth, RBAC, 2FA, OTP/notifications, audit, admin shell, atomic stock prototype | TODO |
+| 3 | Catalog + storefront shell/pages | TODO |
+| 4 | Reservations, oversell protection, concurrency tests | TODO |
+| 5 | Cart, checkout, orders, coupons, tax/delivery config | TODO |
+| 6 | Payments: adapters, verify-first, idempotency, reconciliation | TODO |
+| 7 | Courier, delivery, tracking | TODO |
+| 8 | Returns, refunds, notifications | TODO |
+| 9 | Content, reviews, inquiries, reports | TODO |
+| 10 | Hardening, backup/restore, launch-readiness report | TODO |
+
+## Immediate next actions
+
+1. Copy the full owner `CM2.md` to `WORKPLAN.md` (verbatim) — see `BLOCKERS.md`.
+2. Install Playwright + Chromium and capture the sample baselines; commit `docs/ui/baseline/`.
+3. Phase 1: Docker Compose (PostgreSQL 17, Redis), NestJS API skeleton, Prisma 7 init, env
+   templates, lint/CI, real-DB test harness, ADRs for architecture/threat model/ERD.
+4. UI-2 remainder: charts (SVG + table alternative), gallery/zoom, mega menu, dock, sidebar,
+   announcement bar, promo band, rating, count-up, unsaved-changes guard.

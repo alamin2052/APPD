@@ -1,0 +1,2390 @@
+{
+  "capturedAt": "2026-12-05T11:53:48.498Z",
+  "sampleSha256": "5a48a46348a47d9ef5d8eb361732c78e174bb51d23c3e0a80232f0e4167abcde",
+  "shots": [
+    {
+      "route": "home",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/home-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/product-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/cart-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/checkout-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/success-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/dashboard-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/orders-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/order-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/products-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/add-product-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/shoppers-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/analytics-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/marketing-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-settings-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/signin-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/notfound-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/home-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/product-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/cart-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/checkout-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/success-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/dashboard-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/orders-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/order-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/products-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/add-product-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/shoppers-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/analytics-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/marketing-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-settings-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/signin-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/notfound-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/home-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/product-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/cart-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/checkout-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/success-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/dashboard-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/orders-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/order-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/products-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/add-product-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/shoppers-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/analytics-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/marketing-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-settings-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/signin-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/notfound-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/home-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/product-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/cart-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/checkout-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/success-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/dashboard-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/orders-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/order-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/products-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/add-product-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/shoppers-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/analytics-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/marketing-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/store-settings-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/signin-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": false,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/notfound-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/home-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/product-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/cart-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/checkout-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/success-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/dashboard-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/orders-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/order-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/products-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/add-product-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/shoppers-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/analytics-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/marketing-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-settings-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/signin-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/notfound-360x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/home-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/product-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/cart-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/checkout-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/success-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/dashboard-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/orders-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/order-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/products-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/add-product-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/shoppers-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/analytics-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/marketing-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-settings-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/signin-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/notfound-768x1024.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 600",
+        "Manrope 700",
+        "Sora 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/home-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/product-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/cart-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/checkout-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/success-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/dashboard-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/orders-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/order-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/products-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/add-product-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/shoppers-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/analytics-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/marketing-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-settings-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/signin-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/notfound-1280x800.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "home",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/home-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "product",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/product-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "cart",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/cart-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "checkout",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/checkout-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "success",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/success-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "dashboard",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/dashboard-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "orders",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/orders-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "order",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/order-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "products",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/products-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "add-product",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/add-product-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "shoppers",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/shoppers-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "analytics",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/analytics-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "marketing",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/marketing-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "store-settings",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/store-settings-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "signin",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/signin-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 700",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    },
+    {
+      "route": "notfound",
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "reduced": true,
+      "file": "/workspace/chats/6f25cf3907c905a998b29616/docs/ui/baseline/reduced/notfound-1536x864.png",
+      "fonts": [
+        "Manrope 400",
+        "Manrope 500",
+        "Manrope 600",
+        "Manrope 700",
+        "Manrope 800",
+        "Sora 800",
+        "Manrope 200 800"
+      ]
+    }
+  ]
+}

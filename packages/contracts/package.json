@@ -1,0 +1,11 @@
+{
+  "name": "@novacart/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared enums and domain contracts (single source for statuses and tone map)",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

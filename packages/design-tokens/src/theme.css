@@ -1,0 +1,40 @@
+/* Tailwind v4 theme mapping: exposes the semantic tokens as utilities
+   (bg-surface-card, text-muted, rounded-card, ...). Values reference the
+   CSS variables in tokens.css so there is exactly one source of truth. */
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-surface-solid: var(--color-surface-solid);
+  --color-surface-deep: var(--color-surface-deep);
+  --color-surface-card: var(--color-surface-card);
+  --color-text: var(--color-text);
+  --color-muted: var(--color-text-muted);
+  --color-line: var(--color-border);
+  --color-line-strong: var(--color-border-strong);
+  --color-primary: var(--color-primary);
+  --color-primary-end: var(--color-primary-end);
+  --color-on-primary: var(--color-on-primary);
+  --color-accent: var(--color-accent);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-highlight: var(--color-highlight);
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+  --color-info: var(--color-info);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  --radius-card: var(--radius-card);
+  --radius-button: var(--radius-button);
+  --radius-input: var(--radius-input);
+  --radius-tag: var(--radius-tag);
+  --radius-pill: var(--radius-pill);
+
+  --spacing-card: var(--space-card);
+  --spacing-section: var(--space-section);
+  --spacing-stack: var(--space-stack);
+
+  --ease-out: var(--ease-out);
+  --ease-pop: var(--ease-pop);
+}
