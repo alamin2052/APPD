@@ -23,7 +23,11 @@ Things only the owner can do. The build continues with safe defaults meanwhile.
 - [ ] Hosting region/provider and budget (PostgreSQL 17/18 support).
 - [ ] Catalog and opening stock data format and source.
 
-## Repository
+## Repository and environment
 
-- [ ] Copy the full master workplan (`CM2.md`) into `WORKPLAN.md` verbatim (see `BLOCKERS.md`).
+- [ ] Provide the original `CM2.md` file inside the repository (the GitHub repo contains only
+      `novacart.html`, and the chat attachment is extracted text, not a file). `WORKPLAN.md` holds an
+      index until then; a byte-for-byte copy needs the source file (`BLOCKERS.md` B-1).
+- [ ] Provide Docker or a PostgreSQL 17 `DATABASE_URL` so Prisma migrations and real-database
+      concurrency tests can run (B-3).
 - [ ] Review provisional decisions in `DECISIONS.md` (marked AUTO-DECIDED).

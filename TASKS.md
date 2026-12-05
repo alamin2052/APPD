@@ -8,9 +8,9 @@ artifact). UI milestones UI-0…UI-2 precede the next functional phase.
 
 | ID | Scope | Status | Evidence / note |
 |---|---|---|---|
-| UI-0 | Preflight, sample placed, conformance matrix, ADR UI-001, adoption plan | DONE (baselines exception) | `docs/ui/approved/novacart.html`, `docs/ui/UI_CONFORMANCE.md`, `docs/ui/UI_ADOPTION_PLAN.md`, `DECISIONS.md`. Baseline screenshots NOT captured — no Playwright browser in this environment (`BLOCKERS.md`). |
+| UI-0 | Preflight, sample placed, conformance matrix, ADR UI-001, adoption plan, baselines | DONE | 136/136 baselines captured (17 routes × 4 viewports × normal/reduced motion), Sora/Manrope recorded as rendered, `docs/ui/baseline/_manifest.json`. Conformance matrix and adoption plan committed. |
 | UI-1 | Tokens, self-hosted fonts, Bangla fallback, contrast fixes, tone map, budgets | DONE | `packages/design-tokens/*`, `npm run verify:contrast` all pairs pass, `packages/contracts/src/status.test.ts`, ADR UI-005 budgets. Bangla specimen is in `/dev/ui`; native review pending. |
-| UI-2 | `packages/ui` components and dev gallery | IN PROGRESS | Gallery renders (SSR 200) at `/dev/ui`; 24 unit tests pass; axe/Playwright evidence pending (no browser). 25 primitives implemented: button, card, tag, badge, status/stock tag, inputs (text, textarea, select, checkbox, radio card, phone, OTP), filter chips, tabs, table, pagination, steps, meter, alert, toast queue, skeleton, empty/error/permission states, dialog/drawer/confirm, product art, price, stat, breadcrumb, accordion. Gallery at `/dev/ui`. Still missing: charts, carousel, gallery/zoom, mega menu, dock, sidebar, promo band, announcement bar, rating, count-up, unsaved-changes guard, production axe/Playwright evidence. |
+| UI-2 | `packages/ui` components and dev gallery | DONE (remaining new components listed below) | axe 0 serious/critical + 7 keyboard checks pass in EN and BN at 360/1280 (`docs/ui/conformance/gallery-report.json`); screenshots committed. 25 primitives implemented: button, card, tag, badge, status/stock tag, inputs (text, textarea, select, checkbox, radio card, phone, OTP), filter chips, tabs, table, pagination, steps, meter, alert, toast queue, skeleton, empty/error/permission states, dialog/drawer/confirm, product art, price, stat, breadcrumb, accordion. Gallery at `/dev/ui`. Still missing: charts, carousel, gallery/zoom, mega menu, dock, sidebar, promo band, announcement bar, rating, count-up, unsaved-changes guard, production axe/Playwright evidence. |
 | UI-3 | Storefront shell (header, mega menu, drawer, bottom nav, announcement bar, footer, cookie center, search overlay, 404/error/offline) | TODO | Needs categories/navigation/search APIs or labelled fixtures. |
 | UI-4 | Admin shell (login/2FA, sidebar, top bar, dock, table/form patterns, dashboard, notifications) | TODO | Needs Phase 2 auth and nav manifest. |
 | UI-5 | Storefront pages per directive 4.1 | TODO | With Phases 3, 5, 7, 8, 9. |
@@ -22,7 +22,7 @@ artifact). UI milestones UI-0…UI-2 precede the next functional phase.
 
 | Phase | Scope | Status |
 |---|---|---|
-| 1 | Repository + monorepo, Docker PostgreSQL/Redis, env templates, lint/typecheck/CI, test harness, ADRs, threat model, ERD, state machines | IN PROGRESS (repo + UI foundation done; API/DB/CI TODO) |
+| 1 | Repository + monorepo, Docker PostgreSQL/Redis, env templates, lint/typecheck/CI, test harness, ADRs, threat model, ERD, state machines | IN PROGRESS — done: monorepo, compose file, `.env.example`, CI workflow, API skeleton with `/api/health`, system context, module map, ERD draft, threat model, order/payment/stock workflows. TODO: Prisma 7 schema + first migration (blocked on Docker), real-PostgreSQL test harness, request validation with Zod, structured logging, lint config. |
 | 2 | Staff auth, RBAC, 2FA, OTP/notifications, audit, admin shell, atomic stock prototype | TODO |
 | 3 | Catalog + storefront shell/pages | TODO |
 | 4 | Reservations, oversell protection, concurrency tests | TODO |

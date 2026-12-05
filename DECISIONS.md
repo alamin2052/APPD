@@ -156,6 +156,34 @@ the seeded default from the sample. The real brand name, logo and domain await t
 
 ---
 
+## ADR STACK-004 — API skeleton and health endpoint
+
+**Date:** 5 Dec 2026 · **Status:** AUTO-DECIDED (provisional)
+
+NestJS 11 with `reflect-metadata`, CommonJS output, `tsc` build (no CLI wrapper yet). Root module
+imports `HealthModule` only; `GET /api/health` returns `{status, service, version, timestamp}` and
+nothing internal. CORS is an explicit two-origin allowlist with credentials; the global prefix is
+`/api`. Verified at runtime: `200` with the expected JSON. No business modules exist yet.
+
+## ADR STACK-005 — Verification tooling in a non-root sandbox
+
+**Date:** 5 Dec 2026 · **Status:** AUTO-DECIDED (provisional)
+
+The sandbox has no root, no system fonts, no Docker and no browser libraries. To keep verification
+honest rather than skipped:
+
+- Chromium libraries are extracted from Ubuntu 24.04 `.deb` files into `~/.pwlibs` by
+  `scripts/setup-playwright.sh`; `scripts/pw-env.sh` exports `LD_LIBRARY_PATH`,
+  `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` and `FONTCONFIG_FILE`.
+- DejaVu fonts come from the official upstream release into `~/.local/share/fonts`; the sample's
+  Sora/Manrope are injected from the self-hosted `@fontsource` files during capture only.
+- `gitleaks` is unavailable, so `scripts/secret-scan.mjs` provides a dependency-free deterministic
+  scan (private keys, cloud tokens, JWTs, assigned secrets) over tracked and untracked files. CI
+  runs it. Add gitleaks when the runner supports it without weakening this gate.
+- The dev server cannot hydrate client components in this sandbox (HMR socket rejected). UI evidence
+  therefore runs against `npm run build:ui-evidence` + `next start`, while the normal production
+  build keeps `/dev/ui` returning 404. Recorded in `BLOCKERS.md` B-5.
+
 ## Open decisions inherited from the workplan
 
 D-1 … D-19 (stock reservation point, single pool, cancellation rights, returns, refunds, currencies,

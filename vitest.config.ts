@@ -5,7 +5,11 @@ export default defineConfig({
   plugins: [react()],
   test: {
     environment: 'jsdom',
-    include: ['packages/**/src/**/*.test.{ts,tsx}', 'packages/**/scripts/**/*.test.{ts,mjs}'],
+    include: [
+      'packages/**/src/**/*.test.{ts,tsx}',
+      'packages/**/scripts/**/*.test.{ts,mjs}',
+      'apps/**/src/**/*.test.ts',
+    ],
     css: false,
     reporters: 'default',
   },

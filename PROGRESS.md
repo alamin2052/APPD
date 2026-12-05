@@ -1,47 +1,52 @@
 # PROGRESS.md
 
-**Resume point:** Phase 1 (foundations) alongside UI-2 remainder. Last updated 5 Dec 2026.
+**Resume point:** Phase 1 — infrastructure and API skeleton. Last updated 5 Dec 2026.
 
 ## Current state
 
-- **Branch:** `freebuff/6f25cf3907c905a998b29616`
-- **Latest commit:** UI-0/UI-1 foundation is in the working tree; commit it as the first milestone
-  commit (`git add` + message in `CHANGELOG.md` style).
+- **Branch:** `ui-2-conformance` (UI-0…UI-2 committed at `6c97d3a`; Phase 1 kickoff is the next commit).
 - **Remote push:** not pushed (no push requested).
-- **Current phase:** Phase 1 started; UI-0 and UI-1 complete, UI-2 in progress.
-- **What exists:** npm-workspace monorepo; `apps/storefront` Next.js 16 app with the approved
-  tokens, self-hosted Sora/Manrope/Hind Siliguri, a home scaffold and the dev-only `/dev/ui`
-  component gallery; `packages/design-tokens`; `packages/contracts` (status enums, tone map,
-  labels); `packages/ui` (primitives + `ui.css`); governance documents; approved sample copy;
-  conformance matrix; baseline capture script.
-- **What does not exist yet:** API, database, Docker, CI, admin app, auth, catalog, cart/checkout,
-  all business logic. No Playwright browsers, so no baseline screenshots and no axe/Playwright
-  evidence yet.
+- **Phase:** UI-0…UI-2 **DONE**. Phase 1 **IN PROGRESS** (kickoff only).
+- **Exists:** monorepo; design tokens; contracts; 25 UI primitives + gallery; 136 sample baselines;
+  axe/keyboard evidence; Docker Compose for PostgreSQL 17 + Redis; `.env.example`; NestJS API with
+  `GET /api/health`; architecture/ERD/threat-model/workflow documents; CI workflow; secret scan.
+- **Does not exist:** database schema/migrations (Prisma 7), auth/staff/RBAC, catalog, cart,
+  checkout, payments, admin app, worker, real CI run. Docker is not installed in this sandbox.
 
 ## Verification last run (5 Dec 2026)
 
 ```
-npm run verify:tokens     # PASS - no raw hex outside token sources
-npm run verify:contrast   # PASS - 16/16 pairs (AA)
-npm run typecheck         # PASS - tsc --noEmit for the storefront app (package sources are
-                          #        type-checked as imported modules by next build)
-npm test                  # PASS - 4 files, 24 tests
-npm run build             # PASS - Next.js 16.5, 3 routes, static prerender
+npm run secret-scan        # PASS - 66 text files, no findings
+npm run verify:tokens      # PASS
+npm run verify:contrast    # PASS - 16/16 pairs (AA)
+npm run typecheck          # PASS - api + storefront
+npm test                   # PASS - 5 files, 26 tests
+npm run build              # PASS - Next.js 16.5
+npm run build:api          # PASS - tsc -> dist
+node apps/api/dist/main.js # GET /api/health -> 200 {"status":"ok",...}
 ```
 
-Dev server: `next dev -H 0.0.0.0 -p 3000`, `/` and `/dev/ui` both answer 200 through the preview
-host. **Not done:** baseline screenshots (no Playwright browser), axe/Playwright keyboard evidence,
-and visual inspection of the gallery in a real browser. Bangla copy awaits native review.
+UI evidence:
+
+```
+node docs/ui/scripts/capture-baselines.mjs   # 136/136 sample screenshots, 0 failures
+node docs/ui/scripts/verify-gallery.mjs http://127.0.0.1:3002
+  # axe 0 serious/critical; focus ring, tabs arrows, dialog focus/trap/Esc, chip aria-pressed
+  # PASS in EN and BN at 360 and 1280 px
+```
+
+Not verified: Docker/PostgreSQL/Redis bring-up (no Docker), migrations (none yet), CI (never run on
+GitHub), real-device Bangla, native Bangla copy review.
 
 ## Exact next actions
 
-1. Add the full workplan text to `WORKPLAN.md` (owner copy `CM2.md`).
-2. Install Playwright + Chromium, run `node docs/ui/scripts/capture-baselines.mjs`, commit baselines.
-3. Phase 1 infrastructure: Docker Compose for PostgreSQL 17 + Redis, NestJS API skeleton, Prisma 7,
-   `.env.example`, ESLint/Prettier/CI, test harness with real PostgreSQL, architecture/threat-model
-   docs and the ERD + state-machine documents.
-4. Finish UI-2 remaining components and add axe + keyboard tests once Playwright is available.
+1. Owner: place the original `CM2.md` file in the repository so `WORKPLAN.md` can be byte-identical
+   (`BLOCKERS.md` B-1). The index currently in place is not a substitute for the full text.
+2. Phase 1 continuing: Prisma 7 schema + first migration against PostgreSQL 17 (needs Docker or a
+   database URL), request validation (Zod), structured logging, and the real-DB test harness.
+3. Then Phase 2: staff auth, RBAC, 2FA, OTP/notifications, audit, admin shell, atomic stock
+   prototype with a concurrency test.
 
 ## Files to read next
 
-`WORKPLAN.md` → `DECISIONS.md` → `TASKS.md` → `docs/ui/UI_CONFORMANCE.md` → `AGENTS.md`.
+`WORKPLAN.md` → `DECISIONS.md` → `TASKS.md` → `docs/architecture/*` → `docs/reports/ui-2-milestone.md`.
