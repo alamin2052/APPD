@@ -66,3 +66,7 @@ GitHub), real-device Bangla, native Bangla copy review.
 ## Files to read next
 
 `WORKPLAN.md` → `DECISIONS.md` → `TASKS.md` → `docs/architecture/*` → `docs/reports/ui-2-milestone.md`.
+
+## Checkpoints
+
+- 2026-12-05 · `1 · delivery-contract tooling · b08c18af762a3e85c739caa8882d279dbb97265f · local only`

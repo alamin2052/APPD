@@ -31,3 +31,8 @@ Things only the owner can do. The build continues with safe defaults meanwhile.
 - [ ] Provide Docker or a PostgreSQL 17 `DATABASE_URL` so Prisma migrations and real-database
       concurrency tests can run (B-3).
 - [ ] Review provisional decisions in `DECISIONS.md` (marked AUTO-DECIDED).
+
+## Push (R7)
+
+- [ ] The sandbox has no push credential. Push the branch or apply `handoff/2026-12-05-b08c18a.bundle`
+      (`git bundle verify` then `git fetch handoff/2026-12-05-b08c18a.bundle`). Commit `b08c18af762a3e85c739caa8882d279dbb97265f` holds the checkpoint.
