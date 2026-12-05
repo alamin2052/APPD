@@ -20,6 +20,9 @@ coverage/
 playwright-report/
 test-results/
 
+# handoff bundles (R7 fallback when the shell cannot push)
+handoff/
+
 # ui capture artifacts that are regenerated
 docs/ui/baseline/tmp/
 

@@ -1,17 +1,33 @@
 # PROGRESS.md
 
-**Resume point:** Phase 1 — infrastructure and API skeleton. Last updated 5 Dec 2026.
+**Resume point:** Phase 1 — delivery-contract tooling and capability-aware status. Last updated 5 Dec 2026.
 
 ## Current state
 
-- **Branch:** `ui-2-conformance` (UI-0…UI-2 committed at `6c97d3a`; Phase 1 kickoff is the next commit).
-- **Remote push:** not pushed (no push requested).
+- **Branch:** `ui-2-conformance` (UI-0…UI-2 at `6c97d3a`, Phase 1 kickoff at `e17375e`, contract tooling is the next commit).
+- **Remote push:** this shell has no credential (`CAP_PUSH=FAIL`, B-7); pushes go through the platform connection, then `scripts/checkpoint.mjs --verify-only` confirms the remote SHA.
 - **Phase:** UI-0…UI-2 **DONE**. Phase 1 **IN PROGRESS** (kickoff only).
 - **Exists:** monorepo; design tokens; contracts; 25 UI primitives + gallery; 136 sample baselines;
   axe/keyboard evidence; Docker Compose for PostgreSQL 17 + Redis; `.env.example`; NestJS API with
   `GET /api/health`; architecture/ERD/threat-model/workflow documents; CI workflow; secret scan.
 - **Does not exist:** database schema/migrations (Prisma 7), auth/staff/RBAC, catalog, cart,
   checkout, payments, admin app, worker, real CI run. Docker is not installed in this sandbox.
+
+## Capabilities (R4, full table in `docs/ENV_STATUS.md`)
+
+`Environment: CAP_PUSH=FAIL CAP_DOCKER=FAIL CAP_DB=FAIL CAP_REDIS=FAIL CAP_BROWSER=PASS CAP_NODE=PASS`
+
+Real-database evidence must therefore come from CI service containers (R6 option 3); the Phase 1
+items that need it are marked `BLOCKED-ENV` in `TASKS.md`.
+
+## Files read in full (R3)
+
+| File | Read |
+|---|---|
+| `ENV_AND_DELIVERY_CONTRACT.md` (owner message) | read in full (R1–R10, Sections 1–5) |
+| `AGENTS.md`, `PROGRESS.md`, `TASKS.md`, `BLOCKERS.md`, `DECISIONS.md`, `OWNER_ACTIONS.md`, `WORKPLAN.md` (index), `package.json`, `docker-compose.yml`, `.env.example`, `.github/workflows/ci.yml` | read in full |
+| `WORKPLAN.md` (owner master workplan) | **not available** — repository holds the 2,752-byte index; Parts I–XII and Appendices A–C await the owner file (B-1) |
+| `docs/ui/UI_ADOPTION_DIRECTIVE.md` | **not available** (B-6); earlier UI decisions are recorded in `DECISIONS.md` |
 
 ## Verification last run (5 Dec 2026)
 

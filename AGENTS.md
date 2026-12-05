@@ -3,6 +3,18 @@
 This is the canonical rules file. `CLAUDE.md` points here. Read this, `PROGRESS.md`,
 `TASKS.md` and `DECISIONS.md` at the start of every session, then `git status` / `git log`.
 
+## Delivery contract (summary of ENV_AND_DELIVERY_CONTRACT.md, R1–R10)
+
+The repository is the only source of truth; a chat attachment is never the only copy (R1).
+`scripts/verify-sources` checks every checksum and is never edited to pass (R2). Long files are read
+fully, in ranges, and recorded (R3). `scripts/doctor` writes CAP flags to `docs/ENV_STATUS.md` (R4);
+a missing capability means `BLOCKED-ENV`, never a weakened requirement (R5), and real-database
+evidence follows Docker → rootless → CI service containers (R6). `scripts/checkpoint` runs the
+checks, commits, pushes and verifies the remote SHA (R7). A phase passes only through
+`scripts/gate-check` with green remote CI (R8). `HANDOFF.md` is the fixed-shape resume file (R9);
+every report starts with the honest status line (R10). Where the contract is stricter than Appendix
+C, the contract wins; it never relaxes the Hard Stops or invariants.
+
 ## Source of truth
 
 1. **WORKPLAN.md** — product and engineering source of truth (scope, rules, data, phases,

@@ -1,0 +1,33 @@
+{
+  "name": "novacart",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "moby": true,
+      "dockerDashComposeVersion": "v2"
+    },
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb",
+    "storage": "32gb"
+  },
+  "forwardPorts": [3000, 3001, 4000, 5432, 6379],
+  "portsAttributes": {
+    "3000": { "label": "storefront" },
+    "3001": { "label": "admin" },
+    "4000": { "label": "api" },
+    "5432": { "label": "postgres" },
+    "6379": { "label": "redis" }
+  },
+  "postCreateCommand": "npm ci",
+  "postStartCommand": "docker compose up -d --wait || echo 'compose not started; run: docker compose up -d --wait'",
+  "remoteUser": "node",
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode", "bradlc.vscode-tailwindcss"]
+    }
+  }
+}

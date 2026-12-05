@@ -21,6 +21,8 @@ jobs:
           cache: npm
       - name: Install (lockfile)
         run: npm ci
+      - name: Source integrity (R2)
+        run: node scripts/verify-sources.mjs
       - name: Secret scan
         run: npm run secret-scan
       - name: Token policy (no raw hex)
@@ -35,3 +37,46 @@ jobs:
         run: npm run build
       - name: Build API
         run: npm run build:api
+
+  database:
+    name: Real database (R6)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: novacart
+          POSTGRES_PASSWORD: novacart_test
+          POSTGRES_DB: novacart
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U novacart -d novacart"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ['6379:6379']
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://novacart:novacart_test@localhost:5432/novacart
+      REDIS_URL: redis://localhost:6379
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install (lockfile)
+        run: npm ci
+      - name: Environment doctor
+        run: node scripts/doctor.mjs
+      - name: Real-database concurrency suite
+        run: node scripts/test-db.mjs
+      - name: Upload environment status
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: env-status
+          path: docs/ENV_STATUS.md

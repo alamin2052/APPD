@@ -1,0 +1,39 @@
+{
+  "phase": 1,
+  "name": "Architecture, environment, test harness, ADRs, threat model, ERD and state machines",
+  "ci": { "workflow": "CI", "required": true },
+  "capabilities": ["CAP_NODE", "CAP_DB", "CAP_REDIS", "CAP_PUSH"],
+  "evidence": [
+    { "path": "WORKPLAN.md", "description": "Full owner workplan, byte-identical to CM2.md" },
+    { "path": "ENV_AND_DELIVERY_CONTRACT.md", "description": "Owner delivery contract" },
+    { "path": "docs/SOURCES.sha256", "description": "Owner-supplied source checksums" },
+    { "path": "docs/ENV_STATUS.md", "description": "Environment doctor output (R4)" },
+    { "path": ".devcontainer/devcontainer.json", "description": "Reproducible environment with Docker" },
+    { "path": "docker-compose.yml", "description": "PostgreSQL 17 and Redis 7" },
+    { "path": ".env.example", "description": "Environment template" },
+    { "path": ".github/workflows/ci.yml", "description": "CI with source integrity and real-database jobs" },
+    { "path": "docs/architecture/system-context.md", "description": "System context" },
+    { "path": "docs/architecture/containers-and-modules.md", "description": "Containers and modules" },
+    { "path": "docs/architecture/database-erd.md", "description": "Draft ERD" },
+    { "path": "docs/architecture/threat-model.md", "description": "Threat model" },
+    { "path": "docs/workflows/order-lifecycle.md", "description": "Order state machine" },
+    { "path": "docs/workflows/payment-lifecycle.md", "description": "Payment state machine" },
+    { "path": "docs/workflows/stock-reservation.md", "description": "Stock reservation workflow" },
+    { "path": "docs/ui/UI_CONFORMANCE.md", "description": "UI conformance matrix" }
+  ],
+  "uiConformance": {
+    "description": "UI directive conformance for this phase: the gallery evidence suite must exist and be clean",
+    "evidence": [
+      "docs/ui/UI_CONFORMANCE.md",
+      "docs/ui/conformance/gallery-report.json",
+      "docs/ui/conformance/gallery-en-360x800.png",
+      "docs/ui/conformance/gallery-en-1280x800.png",
+      "docs/ui/conformance/gallery-bn-360x800.png"
+    ]
+  },
+  "commands": [
+    { "name": "source integrity", "script": "scripts/verify-sources.mjs" },
+    { "name": "contrast", "cmd": "node", "args": ["packages/design-tokens/scripts/verify-contrast.mjs"] },
+    { "name": "real-database suite", "script": "scripts/test-db.mjs" }
+  ]
+}

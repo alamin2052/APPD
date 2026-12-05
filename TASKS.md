@@ -22,7 +22,7 @@ artifact). UI milestones UI-0…UI-2 precede the next functional phase.
 
 | Phase | Scope | Status |
 |---|---|---|
-| 1 | Repository + monorepo, Docker PostgreSQL/Redis, env templates, lint/typecheck/CI, test harness, ADRs, threat model, ERD, state machines | IN PROGRESS — done: monorepo, compose file, `.env.example`, CI workflow, API skeleton with `/api/health`, system context, module map, ERD draft, threat model, order/payment/stock workflows. TODO: Prisma 7 schema + first migration (blocked on Docker), real-PostgreSQL test harness, request validation with Zod, structured logging, lint config. |
+| 1 | Repository + monorepo, Docker PostgreSQL/Redis, env templates, lint/typecheck/CI, test harness, ADRs, threat model, ERD, state machines | IN PROGRESS — see the Phase 1 task table below. |
 | 2 | Staff auth, RBAC, 2FA, OTP/notifications, audit, admin shell, atomic stock prototype | TODO |
 | 3 | Catalog + storefront shell/pages | TODO |
 | 4 | Reservations, oversell protection, concurrency tests | TODO |
@@ -32,6 +32,24 @@ artifact). UI milestones UI-0…UI-2 precede the next functional phase.
 | 8 | Returns, refunds, notifications | TODO |
 | 9 | Content, reviews, inquiries, reports | TODO |
 | 10 | Hardening, backup/restore, launch-readiness report | TODO |
+
+## Phase 1 tasks (R5: each task lists the capabilities it needs)
+
+`BLOCKED-ENV` means the work cannot be verified in this environment; the requirement is kept, not
+weakened. Evidence must then come from CI service containers (R6 option 3).
+
+| ID | Task | Needs | Status |
+|---|---|---|---|
+| P1-1 | Monorepo, tokens, contracts, UI foundation | CAP_NODE | DONE — committed at `6c97d3a` |
+| P1-2 | Docker Compose PostgreSQL 17 + Redis, `.env.example` | CAP_DOCKER | DONE (files); bring-up **BLOCKED-ENV (CAP_DOCKER)** |
+| P1-3 | NestJS API skeleton, `GET /api/health`, build | CAP_NODE | DONE — verified 200 |
+| P1-4 | Architecture docs, ADRs, ERD draft, threat model, state machines | CAP_NODE | DONE |
+| P1-5 | Prisma 7 schema and first migration against PostgreSQL 17 | CAP_DB | BLOCKED-ENV (CAP_DB, CAP_DOCKER) |
+| P1-6 | Real-PostgreSQL test harness and concurrency suite | CAP_DB | Harness written (`scripts/test-db.mjs`); execution **BLOCKED-ENV (CAP_DB)** |
+| P1-7 | Request validation (Zod) and structured logging | CAP_NODE | TODO |
+| P1-8 | Lint configuration | CAP_NODE | TODO |
+| P1-9 | Source integrity, doctor, checkpoint, gate-check, devcontainer, CI real-database job | CAP_NODE | DONE — `docs/ENV_STATUS.md`, `scripts/*`, `.devcontainer/`, CI |
+| P1-10 | Phase 1 gate (`scripts/gate-check --phase 1`) | CAP_PUSH, CAP_DB | BLOCKED-ENV (CAP_PUSH, CAP_DB) — CI cannot run green until sources and DB evidence exist |
 
 ## Immediate next actions
 
