@@ -69,4 +69,5 @@ GitHub), real-device Bangla, native Bangla copy review.
 
 ## Checkpoints
 
+- 2026-12-05 · `1 · delivery-contract tooling · f1cd43e37f39eee66d58a3e5a8da043103cee4db · pushed`
 - 2026-12-05 · `1 · delivery-contract tooling · b08c18af762a3e85c739caa8882d279dbb97265f · local only`
